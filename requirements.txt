@@ -1,0 +1,6 @@
+discord
+py-cord
+spotipy
+python-dotenv
+PyNaCl
+Flask
