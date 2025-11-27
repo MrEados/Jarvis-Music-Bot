@@ -1,7 +1,5 @@
 # --- README_MD.PY ---
 
-# Jarvis Botu İçin Nihai README Metni
-README_CONTENT = """
 # 🤖 JARVIS DISCORD MÜZİK BOTU
 
 ## ⚠️ UYARI: BOT ÇEVRİMDIŞI (OFFLINE)
@@ -12,7 +10,7 @@ Bu proje, kodlama ve dağıtım aşaması tamamlanmış olmasına rağmen, şu a
 
 ## 🌟 Proje Özeti
 
-Bu proje, bir siber güvenlik öğrencisinin bakış açısıyla geliştirilmiş, **Python** tabanlı, **7/24 aktif** kalma yeteneğine sahip bir Discord Müzik Botudur. Bot, Spotify ve YouTube API'lerini kullanarak yüksek kaliteli ses akışı sağlar.
+Bu proje, bir siber güvenlik öğrencisinin bakış açısıyla geliştirilmiş, **Python** tabanlı, **7/24 aktif** kalma yeteneğine sahip bir Discord Müzik Botudur. 
 
 | Bileşen | Kullanılan Araç | Görev |
 | :--- | :--- | :--- |
@@ -22,6 +20,19 @@ Bu proje, bir siber güvenlik öğrencisinin bakış açısıyla geliştirilmiş
 | **7/24 Aktiflik** | `Flask` ve `Threading` | Botun uyku moduna geçmesini engelleme (Keep-Alive). |
 
 ---
+
+## 🎧 Komutlar (Commands)
+
+**Bot, Discord sunucunuzda aşağıdaki komutlarla kontrol edilir:**
+
+| Komut | Açıklama | Örnek Kullanım |
+| :--- | :--- | :--- |
+| **`!jarvis <isim>`** | Tek komutla şarkıyı arar ve çalmaya başlar. | `!jarvis Star Wars Main Theme` |
+| **`!durdur`** | Çalan müziği duraklatır (Pause). | `!durdur` |
+| **`!başlat`** | Duraklatılan müziği devam ettirir (Resume). | `!başlat` |
+| **`!çık`** | Müziği durdurur ve kanaldan ayrılır. | `!çık` |
+
+***
 
 ## ⚙️ Kurulum ve Dağıtım (Deployment)
 
