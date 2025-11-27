@@ -38,6 +38,18 @@ except Exception as e:
     spotify = None
 
 # --- 5. YOUTUBE VE FFmpeg AYARLARI ---
+# --- 5. YOUTUBE VE FFmpeg AYARLARI ---
+YTDL_OPTIONS = {
+    # ... (Diğer ayarlar)
+    'quiet': True,
+    'no_warnings': True,
+    
+    # YOUTUBE BOT KISITLAMASI ÇÖZÜMÜ:
+    'cookiefile': 'youtube_cookies.txt', # BU SATIRI EKLEYİN!
+    
+    'default_search': 'auto',
+    # ... (Diğer ayarlar)
+}
 YTDL_OPTIONS = {
     'format': 'bestaudio/best',
     'outtmpl': '%(extractor)s-%(id)s-%(title)s.%(ext)s',
