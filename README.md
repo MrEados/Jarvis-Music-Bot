@@ -1,8 +1,9 @@
-# --- README_MD.PY ---
+
 
 # 🤖 JARVIS DISCORD MÜZİK BOTU
 
 ## ⚠️ UYARI: BOT ÇEVRİMDIŞI (OFFLINE)
+## ⚠️ UYARI: AI KULLANILMIŞTIR.
 
 Bu proje, kodlama ve dağıtım aşaması tamamlanmış olmasına rağmen, şu anda **aktif bir sunucuda (Render/Railway/VPS) çalıştırılmamaktadır**. Botu kullanmak için öncelikle bir sunucuya dağıtımını yapmanız gerekmektedir.
 
